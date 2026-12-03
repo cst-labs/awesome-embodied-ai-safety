@@ -361,6 +361,7 @@ The default search window starts in **January 2023**, with older foundational ro
 
 - [Awesome Embodied AI Safety](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety) - Paper-heavy list associated with the 2026 embodied AI safety survey.
 - [Awesome Embodied AI](https://github.com/haoranD/Awesome-Embodied-AI) - Broader embodied AI resource list.
+- [Awesome Embodied AI (BotsTest)](https://github.com/fendouai/awesome-embodied-ai) - Broader robotics index with links to navigation safety filters and visibility-aware path planning.
 - [Awesome Robotics](https://github.com/kiloreux/awesome-robotics) - General robotics resources.
 
 ## Contributing
